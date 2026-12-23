@@ -1,0 +1,21 @@
+# Compiled binaries and build output
+build/
+*.o
+src/conesolver
+src/tracedp
+src/genrule30
+src/bm
+audit/partc_indep
+
+# Python
+__pycache__/
+*.pyc
+
+# Large generated data
+*.bin
+sols35.txt
+src/stage2_results.json
+audit/mus_indep_results.json
+
+# OS files
+.DS_Store
