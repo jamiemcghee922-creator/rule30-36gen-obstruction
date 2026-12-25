@@ -1,0 +1,20 @@
+{
+  "title": "The 36-Generation Hidden-Boundary Obstruction in Elementary Cellular Automaton Rule 30: Exact Solution Counts, Space-Time Forcing, and Exhaustive Minimal Unsatisfiable Cores",
+  "creators": [
+    {
+      "name": "McGhee, Jamie"
+    }
+  ],
+  "description": "A reproducible computational case study of one finite periodic-driver obstruction in elementary cellular automaton Rule 30. Four repetitions of a 9-bit driver and hidden-boundary constraint are impossible, while one, two, and three repetitions are realizable, with exact solution counts and minimal unsatisfiable cores.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "keywords": [
+    "Rule 30",
+    "elementary cellular automata",
+    "cellular automata",
+    "hidden-boundary obstruction",
+    "minimal unsatisfiable cores",
+    "satisfiability"
+  ]
+}
